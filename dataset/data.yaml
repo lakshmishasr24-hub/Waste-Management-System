@@ -1,0 +1,38 @@
+# ============================================================
+# YOLOv8 Dataset Configuration — Waste Sorter
+# ============================================================
+# This file tells the Ultralytics trainer where to find images
+# and labels and how many / which classes exist.
+#
+# Directory layout expected under  dataset/ :
+#
+#   dataset/
+#   ├── data.yaml          ← this file
+#   ├── images/
+#   │   ├── train/         ← training images (.jpg / .png)
+#   │   └── val/           ← validation images (.jpg / .png)
+#   └── labels/
+#       ├── train/         ← YOLO-format .txt label files
+#       └── val/           ← YOLO-format .txt label files
+#
+# Each label file shares the same stem as its image:
+#   images/train/photo_001.jpg  →  labels/train/photo_001.txt
+#
+# Label format (one line per object):
+#   <class_id> <x_center> <y_center> <width> <height>
+# All values are normalized to [0, 1] relative to image size.
+# ============================================================
+
+# Paths (absolute to avoid resolution issues)
+path: C:/Users/rames/OneDrive/Documents/DL/waste-sorter/dataset
+train: images/train      # training images (relative to 'path')
+val: images/val          # validation images (relative to 'path')
+
+# Number of classes
+nc: 3
+
+# Class names (index-aligned)
+names:
+  0: dry_waste
+  1: wet_waste
+  2: e_waste

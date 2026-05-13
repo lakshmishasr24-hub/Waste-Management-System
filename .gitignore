@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# YOLOv8
+runs/
+*.pt
+*.onnx
+
+# Dataset images & labels (too large for git)
+dataset/images/train/*.jpg
+dataset/images/train/*.png
+dataset/images/val/*.jpg
+dataset/images/val/*.png
+dataset/labels/train/*.txt
+dataset/labels/val/*.txt
+dataset/labels/*.cache
+
+# Demo output
+demo_output.jpg
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store

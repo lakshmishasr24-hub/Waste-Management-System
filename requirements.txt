@@ -1,0 +1,18 @@
+# ============================================================
+# Waste Sorter — Python Dependencies
+# ============================================================
+# Install with:  pip install -r requirements.txt
+# ============================================================
+
+# YOLOv8 by Ultralytics — model training & inference
+ultralytics>=8.2.0
+
+# OpenCV — video capture, image processing, GUI rendering
+opencv-python>=4.9.0
+
+# PyTorch & TorchVision — deep-learning backend for YOLO
+torch>=2.1.0
+torchvision>=0.16.0
+
+# NumPy — numerical operations on frames / arrays
+numpy>=1.24.0
