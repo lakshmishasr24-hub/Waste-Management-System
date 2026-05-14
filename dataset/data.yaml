@@ -24,7 +24,7 @@
 # ============================================================
 
 # Paths (absolute to avoid resolution issues)
-path: C:/Users/rames/OneDrive/Documents/DL/waste-sorter/dataset
+path: C:/Users/dhanu/OneDrive/Documents/GitHub/Waste-Management-System/dataset
 train: images/train      # training images (relative to 'path')
 val: images/val          # validation images (relative to 'path')
 
